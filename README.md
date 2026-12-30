@@ -1,5 +1,6 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:5/12/26
+## Reference no:26019585
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -33,10 +34,29 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+~~~
+home page:
+html<div style="width: 100%; height: 100%; position: relative; background: #F8E113">
+  <div style="width: 190px; height: 48px; left: 92px; top: 320px; position: absolute; background: #F90C0C; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) inset"></div>
+  <div style="width: 170px; height: 48px; left: 103px; top: 320px; position: absolute; color: #09D3FF; font-size: 32px; font-family: Inter; font-weight: 700; word-wrap: break-word">REGISTER</div>
+</div>
 
+// REGISTER
+color: #09D3FF;
+font-size: 32px;
+font-family: Inter;
+font-weight: 700;
+word-wrap: break-word
+
+page 2
+
+<div style="width: 100%; height: 100%; position: relative; background: #F40EF9"></div>
+~~~
 
 ## OUTPUT:
-
+~~~
+<img width="1270" height="525" alt="197774f2-9b61-4734-995f-6f5d43e206cc" src="https://github.com/user-attachments/assets/dd86b3d1-42b7-489e-a3c6-d547a5d24e8d" />
+~~~
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
